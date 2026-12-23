@@ -1,4 +1,4 @@
-# AI-Based Dynamic Power Restoration and Resource Allocation System (student prototype)
+# AI-Based Dynamic Power Restoration and Resource Allocation System
 
 A runnable prototype of the case study: it detects a fault on a simulated
 distribution network, ranks the affected loads, allocates generator, battery
@@ -37,7 +37,7 @@ You need Python 3.10 or newer. It was tested on Python 3.13 with streamlit 1.65,
 pandas 3.0, numpy 2.5, scikit-learn 1.9, plotly 7.1 and pulp 2.9.
 
 ```bash
-cd power_restoration_prototype
+cd ai-power-restoration
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
 # macOS/Linux:  source .venv/bin/activate
