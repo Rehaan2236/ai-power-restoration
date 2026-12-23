@@ -1,0 +1,97 @@
+{
+  "fault_runs": 150,
+  "normal_runs": 50,
+  "detection_rate": 1.0,
+  "false_alarm_rate": 0.0,
+  "location_accuracy": 1.0,
+  "fault_type_accuracy": 1.0,
+  "classification_report": {
+    "downstream_outage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 208.0
+    },
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 508.0
+    },
+    "open_conductor": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 76.0
+    },
+    "short_circuit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 74.0
+    },
+    "upstream_supplied": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 184.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1050.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1050.0
+    }
+  },
+  "confusion_labels": [
+    "downstream_outage",
+    "normal",
+    "open_conductor",
+    "short_circuit",
+    "upstream_supplied"
+  ],
+  "confusion_matrix": [
+    [
+      208,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      508,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      76,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      74,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      184
+    ]
+  ]
+}

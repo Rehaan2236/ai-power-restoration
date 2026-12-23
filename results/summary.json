@@ -1,0 +1,45 @@
+{
+  "scenarios": 500,
+  "seed": 2026,
+  "methods": {
+    "static": {
+      "label": "Static rule-based baseline",
+      "mean_weighted_energy_not_served": 68090.7,
+      "mean_energy_not_served_kwh": 2263.2,
+      "mean_critical_restoration_time_min": 101.5,
+      "scenarios_with_critical_load_unserved_before_repair_pct": 52.3,
+      "mean_utilisation_pct": 41.8,
+      "mean_solve_ms": 0.1,
+      "better_than_static_pct": 0.0,
+      "worse_than_static_pct": 0.0
+    },
+    "optimizer_no_replan": {
+      "label": "Optimizer, no re-planning",
+      "mean_weighted_energy_not_served": 67627.3,
+      "mean_energy_not_served_kwh": 2209.3,
+      "mean_critical_restoration_time_min": 103.4,
+      "scenarios_with_critical_load_unserved_before_repair_pct": 53.3,
+      "mean_utilisation_pct": 49.0,
+      "mean_solve_ms": 4.4,
+      "better_than_static_pct": 15.8,
+      "worse_than_static_pct": 9.4
+    },
+    "full": {
+      "label": "Optimizer + dynamic re-planning",
+      "mean_weighted_energy_not_served": 61025.3,
+      "mean_energy_not_served_kwh": 2132.5,
+      "mean_critical_restoration_time_min": 83.4,
+      "scenarios_with_critical_load_unserved_before_repair_pct": 38.9,
+      "mean_utilisation_pct": 59.2,
+      "mean_solve_ms": 4.5,
+      "better_than_static_pct": 27.0,
+      "worse_than_static_pct": 7.8
+    }
+  },
+  "events": {
+    "resource_failure": 219,
+    "new_fault": 189,
+    "none": 92
+  },
+  "scenarios_with_critical_loads_affected": 375
+}
